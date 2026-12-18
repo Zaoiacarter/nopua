@@ -601,3 +601,13 @@ void givenApi_whenCreateOrder_thenPersisted() {
     assertEquals(201, resp.getStatusCode().value());
 }
 ```
+
+
+## 🚀 Self-host
+You can deploy this project on your own infrastructure.
+Commercial self-host is allowed under license terms.
+## 💬 Discussion
+Deployment questions → Discussions; Bugs → Issues
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
